@@ -1,0 +1,28 @@
+{
+	"name": "bunnish",
+	"version": "0.1.0",
+	"author": "Lucas Garron <code@garron.net>",
+	"type": "module",
+	"main": "./dist/lib/bunnish/index.js",
+	"types": "./dist/lib/bunnish/types/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/lib/bunnish/types/index.d.ts",
+			"import": "./dist/lib/bunnish/index.js"
+		}
+	},
+	"dependencies": {
+		"@types/node": "^24.5.2"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.2.4",
+		"@cubing/dev-config": "^0.3.6",
+		"@types/bun": "^1.2.22",
+		"esbuild": "^0.25.10",
+		"typescript": "^5.9.2"
+	},
+	"scripts": {
+		"prepublishOnly": "make prepublishOnly"
+	},
+	"files": ["dist", "src"]
+}
